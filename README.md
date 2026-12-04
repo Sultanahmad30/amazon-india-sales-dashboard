@@ -10,7 +10,8 @@ This project analyzes Amazon India sales data using Microsoft Excel. It presents
 - Total Records: 10,000
 - Date Range: January 2024 – August 2026
 - Dataset: Amazon India Sales Data
-- The cleaned working dataset is available in the `data/` folder.
+- **Original dataset:** `data/Amazon_Sales_Data_India.xlsx` (kept unchanged).
+- **Cleaned dataset:** `data/cleaned_data.xlsx` (prepared for analysis).
 
 ## 3. Data Preparation
 - Reviewed missing values and duplicate Order IDs.
@@ -52,5 +53,6 @@ The current dashboard focuses on monthly sales and profit trends, category-wise 
 
 ## 10. Project Files
 - `dashboard/`: Interactive Excel dashboard.
-- `data/`: Cleaned dataset used for analysis.
+- `data/Amazon_Sales_Data_India.xlsx`: Original dataset.
+- `data/cleaned_data.xlsx`: Cleaned dataset used for analysis.
 - `screenshots/`: Dashboard preview, chart images, and PDF export.
